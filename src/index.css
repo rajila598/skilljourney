@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "@flaticon/flaticon-uicons/css/all/all.css";
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@theme {
+  --font-outfit: "Outfit", sans-serif; 
+  --font-nohemi: "Nohemi", sans-serif;
+
+  --color-primary: #C33241; 
+  --color-secondary: #F9EBEC;
+
+  --animate-float: float 3s ease-in-out infinite;
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+}
+
+@layer components{
+    .container{
+        @apply max-w-[1214px] px-34 py-3 mx-auto my-20;
+    }
+}
